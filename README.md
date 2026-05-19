@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Fatin 👋
 
-<!--
-**FatinRahmann/FatinRahmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering and Science student specializing in Data Science and AI.
 
-Here are some ideas to get you started:
+I'm interested in:
+- Machine Learning
+- GraphRAG and LLM applications
+- Computer Vision
+- Data Science and analytics
+- AI engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### GraphRAG Chatbot with Human-in-the-Loop
+A Streamlit-based chatbot that uses GraphRAG to retrieve structured knowledge and improve answers with human feedback.
+
+### Credit Card Fraud Detection
+A machine learning project focused on detecting fraudulent transactions in highly imbalanced data.
+
+## Tech Stack
+
+Python · SQL · Streamlit · scikit-learn · PyTorch · Git · GitHub · Pandas · NumPy
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/fatinbintinorrahman 
+Email: fatinsyazwaninor@gmail.com
